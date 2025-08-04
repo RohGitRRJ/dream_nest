@@ -15,10 +15,14 @@
   "main": "index.js",
   "devDependencies": {},
   "scripts": {
-    "start": "nodemon index.js"
+    "start": "node index.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "rrajhans04@gmail.com",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "contact": {
+    "mobile": "+917061723425",
+    "email": "rrajhans04@gmail.com"
+  }
 }
